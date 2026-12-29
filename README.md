@@ -1,122 +1,30 @@
-<div align="center">
+<a href="https://vishalnarayan.netlify.app/"><img src="assets/header.svg" width="100%" alt="I build apps that still work when AI doesn’t."></a>
 
-# Vishal Narayan
+I’m Vishal, a full-stack and applied AI engineer in Bengaluru. At The Rescue Tribe I work on [GUAC](https://guac.sg/), a roster and HR platform used by healthcare providers in Singapore and India. [What I’ve built there](https://vishalnarayan.netlify.app/work.html). On my own I launched an Android app and an add-on for VS Code.
 
-### Full-stack engineer building production web, mobile & agentic AI products.
+See more on [my portfolio](https://vishalnarayan.netlify.app/), find me on [LinkedIn](https://www.linkedin.com/in/vishal-n-b95690217/), or write to [vishalnarayan2809@gmail.com](mailto:vishalnarayan2809@gmail.com).
 
-Bengaluru, India · React / TypeScript · Node.js / Express · React Native · Kotlin / Swift · AI systems
+## What I’ve built
 
-<p>
-  <a href="https://vishalnarayan.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/vishal-n-b95690217/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:vishalnarayan2809@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+**[Local Bridge](https://local-bridge.netlify.app/)** sends files, photos, copied text and notifications straight between an Android phone and a Mac, with no account and no cloud. It’s in free beta.<br>
+Kotlin, Jetpack Compose, Swift, SwiftUI, TLS, Bluetooth
 
-</div>
+**[Covenant](https://play.google.com/store/apps/details?id=com.keepcovenant.app)** lets friends make commitments and prove they kept them. A vision model checks each photo, and anyone can appeal. It’s on Google Play. [How it works](https://vishalnarayan.netlify.app/projects/covenant.html)<br>
+React Native, Expo, TypeScript, Supabase, PostgreSQL
 
----
+**[Recall](https://recallknowledge.tech/)** breaks your notes and Notion pages into small ideas, then asks you about them over the following days. [How it works](https://vishalnarayan.netlify.app/projects/recall.html)<br>
+React, TypeScript, Express, PostgreSQL
 
-## What I do
+**[Catalyst](https://marketplace.visualstudio.com/items?itemName=vishaln.catalyst-studio)** is a VS Code extension that turns a product idea into a plan, a task queue and prompts for coding agents. Every stage has a backup model. [How it works](https://vishalnarayan.netlify.app/projects/catalyst.html)<br>
+TypeScript, VS Code Extension API
 
-I’m a full-stack developer working across the entire product path: interaction design, React/TypeScript frontends, Node/Express services, data modelling, deployment, mobile apps, background workflows and AI integrations.
+## New in December
 
-I currently work in a production MERN codebase and build products independently outside work. My recent projects have pushed me deeper into React Native/Expo, native Android/macOS development, secure local networking, Supabase/PostgreSQL, Docker/AWS, model routing and multi-agent orchestration.
+- **[Shipnotes](https://vishalnarayan2809.github.io/shipnotes/)** writes release notes from any public GitHub repo and lists risky changes for the reviewer. Entered in Merry Shipmas 2026. [Code](https://github.com/vishalnarayan2809/shipnotes)
+- **[Release Handoff for Jira](https://devpost.com/software/release-handoff-for-jira)** checks whether QA tested the exact build you’re about to ship. Entered in Codegeist 2026.
+- **[Signal Desk](https://signal-desk-groq-live.netlify.app/)** teaches stock research by keeping evidence, forecast and risk rules apart. Entered in PromptWaves. [Code](https://github.com/vishalnarayan2809/signal-desk-promptwaves)
+- **[AI Presume](https://github.com/vishalnarayan2809/AI-Resume-extension)** drafts a one-page résumé for a job from your own facts, and shows the gaps instead of filling them.
 
-I use coding agents aggressively for speed, but I still review generated code for correctness, maintainability and architecture rather than shipping it blind.
+## Learning and building now
 
-## Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 Recall
-
-A spaced-repetition learning product built around a deliberately small active review set, Notion ingestion and short active-recall sessions.
-
-**React · TypeScript · Express · Supabase · PostgreSQL · Zustand · PWA · Groq · Gemini**
-
-[**Open Recall ↗**](https://recallknowledge.tech/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🤝 Covenant
-
-An Android-first accountability platform built around commitments, squads, reputation and proof-based progress using AI or health data.
-
-**React Native · Expo · TypeScript · Supabase · PostgreSQL · Realtime · AI Vision**
-
-[**Google Play ↗**](https://play.google.com/store/apps/details?id=com.keepcovenant.app) · [**Product site ↗**](https://covenantapp.me/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ Catalyst
-
-A local-first VS Code AI Product Studio that turns product plans into structured implementation artifacts for coding agents, with specialist agents, model routing, fallbacks and workspace-aware handoffs.
-
-**TypeScript · VS Code Extension API · Node.js · Gemini · Groq · OpenRouter**
-
-[**VS Code Marketplace ↗**](https://marketplace.visualstudio.com/items?itemName=vishaln.catalyst-studio)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔗 Local Bridge
-
-Native Android and macOS companions for notifications, clipboard, files, photos, media controls and screen sharing, with secure local Wi-Fi and authenticated Bluetooth LE fallback.
-
-**Kotlin · Jetpack Compose · SwiftUI · Network.framework · BLE · TLS**
-
-[**Website & personal builds ↗**](https://local-bridge.netlify.app/)
-
-</td>
-</tr>
-</table>
-
-## Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,mongodb,postgres,supabase,redis,docker,aws,git,vscode&perline=13" alt="Core technology stack" />
-</div>
-
-<br />
-
-| Area | Tools I use |
-|---|---|
-| **Frontend & mobile** | React, TypeScript, React Native, Expo, Tailwind CSS, NativeWind, Redux Toolkit, RTK Query, Zustand, TanStack Query |
-| **Native & networking** | Kotlin, Jetpack Compose, Swift, SwiftUI, Bonjour/mDNS, Bluetooth LE, certificate-pinned TLS, Android Keystore, macOS Keychain |
-| **Backend** | Node.js, Express, REST APIs, Zod, JWT, RBAC, Redis, background workers, cron jobs, notifications |
-| **Data** | PostgreSQL, Supabase, MongoDB, Mongoose, SQL migrations, pgvector, aggregation, indexing, transactions |
-| **AI / agentic** | Multi-agent orchestration, model routing & failover, RAG, Groq, Gemini, GPT-4o, Ollama, OpenAI-compatible endpoints |
-| **Shipping** | Docker, AWS EC2/S3, OCI, Linux, GitHub, Vitest, Testing Library, PWA/service workers, Playwright-style UI testing |
-
-## Engineering focus
-
-```text
-product thinking  →  clear data flow  →  maintainable architecture  →  ship  →  learn from usage
-```
-
-Right now I’m especially interested in building reliable full-stack products and developer tools where AI is part of the system rather than a decorative chat box.
-
-## A few public repos
-
-- [`AI-Resume-extension`](https://github.com/vishalnarayan2809/AI-Resume-extension) — browser tooling + AI-assisted résumé workflows
-- [`ai_movie_suggestion`](https://github.com/vishalnarayan2809/ai_movie_suggestion) — React-based AI movie discovery
-- [`CongoDb`](https://github.com/vishalnarayan2809/CongoDb) — graph/database learning work
-- [`Data_Warehouse_And_Analytics`](https://github.com/vishalnarayan2809/Data_Warehouse_And_Analytics) — data warehousing and analytics practice
-
----
-
-<div align="center">
-  <sub>Building things, breaking assumptions, fixing both.</sub>
-</div>
+[WatchBridge](https://github.com/Vishal-Maharathy/WatchBridge), an open-source pair of apps by Vishal-Maharathy that links a Wear OS watch to an iPhone. I’m learning how its Kotlin and Swift halves talk over Bluetooth, and building on it.
